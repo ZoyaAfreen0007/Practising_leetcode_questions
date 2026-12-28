@@ -17,3 +17,19 @@ class Solution:
       else:
         return "Invalid"
         
+'''Q.02- You are given an integer array nums sorted in non-decreasing order. Let k be the number of distinct elements in nums.
+Modify nums in-place so that its first k elements contain each distinct value exactly once, in sorted order. Return k.
+Only the first k elements of nums are checked. The remaining elements can have any value, and you do not need to change the length of the array.'''
+
+class Solution:
+    def removeDuplicates(self, nums: list[int]) -> int:
+        if len(nums)==0:
+            return 0
+        k = 1
+        
+        for i in range (1, len(nums)):
+            if nums[i] != nums[k-1]:
+                nums[k] = nums [i]
+                k += 1
+        return k
+        
