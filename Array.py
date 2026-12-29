@@ -33,3 +33,38 @@ class Solution:
                 k += 1
         return k
         
+
+
+'''Given an integer x, return true if x is a palindrome, and false otherwise.'''
+class Solution:
+    def isPalindrome(self, x: int) -> bool:
+        if x < 0:
+            return False
+        
+        original = x              # x =123
+        reverse = 0
+
+        while x>0:
+            rem = x %10                     # rem = 3
+            reverse = reverse * 10 + rem       # rev = 3
+        
+            x = x//10                        
+
+        if original == reverse:
+            return True
+        else:
+            return False
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
